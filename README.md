@@ -1,6 +1,8 @@
 # Space Invaders
 
-A classic Space Invaders arcade game implemented in Python using Pygame.
+A classic Space Invaders arcade game implemented in Python using Pygame. This project was fully built in less than 1 hour using Windsurf with "vibe coding".
+
+![Space Invaders Screenshot](screenshot.png)
 
 ## Features
 
@@ -20,27 +22,33 @@ A classic Space Invaders arcade game implemented in Python using Pygame.
 ## Installation
 
 1. Clone this repository:
+
    ```bash
-   git clone https://github.com/yourusername/space-invaders.git
-   cd space-invaders
+   git clone https://github.com/tartieret/space-invader-windsurf
+   cd space-invader-windsurf
    ```
 
 2. Create a virtual environment:
+
    ```bash
    python3 -m venv .venv
    ```
 
 3. Activate the virtual environment:
    - On Windows:
+
      ```bash
      .venv\Scripts\activate
      ```
+
    - On macOS/Linux:
+
      ```bash
      source .venv/bin/activate
      ```
 
 4. Install dependencies:
+
    ```bash
    pip install -r requirements.txt
    ```
@@ -49,8 +57,9 @@ A classic Space Invaders arcade game implemented in Python using Pygame.
 
 1. Activate the virtual environment (if not already activated)
 2. Run the game:
+
    ```bash
-   python -m src.main
+   python run_game.py
    ```
 
 3. Game Controls:
@@ -89,6 +98,7 @@ game/
 ### Testing
 
 Run tests with pytest:
+
 ```bash
 pytest
 ```
@@ -96,6 +106,7 @@ pytest
 ### Linting
 
 Format and lint code with Ruff:
+
 ```bash
 ruff check .
 ruff format .
